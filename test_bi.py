@@ -1,4 +1,7 @@
+import sqlite3
 import unittest
+from contextlib import closing
+from pathlib import Path
 
 from export_bi import read_demo, visitors
 from run import analyse
@@ -41,3 +44,16 @@ class TestDashboard(unittest.TestCase):
         missing = visitors(crm.iloc[:0], web)
         self.assertEqual(len(missing), 85)
         self.assertTrue(missing.status.eq("Unknown").all())
+
+    def test_follow_up_tracks_cross_channel_visits(self):
+        rows = visitors(*read_demo())
+        sql = Path(__file__).with_name("bi") / "review.sql"
+        with closing(sqlite3.connect(":memory:")) as db:
+            rows.to_sql("Visits", db, index=False)
+            cases = db.execute(sql.read_text(encoding="utf-8")).fetchall()
+        reach = rows.groupby("user_id").source.nunique()
+        self.assertEqual(len({r[0] for r in cases}), 22)
+        self.assertEqual(sum(r[1] == "newsletter" for r in cases), 11)
+        for user, _, status, _, channels in cases:
+            self.assertIn(status, {"Conflict", "Unknown"})
+            self.assertEqual(channels, reach[user])

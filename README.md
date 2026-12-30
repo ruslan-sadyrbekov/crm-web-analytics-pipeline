@@ -2,6 +2,8 @@
 
 I wanted to see how repeat visits affect conversion rates. I counted each visitor once per traffic source and used only unambiguous CRM statuses to calculate conversion. Both inputs are synthetic — [60 CRM records](data/crm_data.csv) and [100 web sessions](data/web_tracking.csv).
 
+[Read the one-page findings in English or German](bi/CRM_Channel_Analysis_EN_DE.pdf) · [Explore the newsletter scenario](https://ruslan-sadyrbekov.github.io/#crm)
+
 ## Why the newsletter rate is 53.33%
 
 Newsletter brought in 26 visitors across 30 sessions. Five had conflicting statuses and six had no known status. Of the 15 visitors I could classify, eight converted (53.33%). That means the rate covers only 15 of 26 visitors (57.69%).
@@ -18,7 +20,7 @@ A visitor can appear under several sources, so these rates cannot tell me which 
 
 The four channel counts add up to 85. I found 22 people in more than one channel, so the overall total is 61 distinct visitors. Of those, 39 have a clear status, eight have conflicting records and 14 have no known status. Counting each source as a separate audience would also overstate the number of conversions.
 
-For the newsletter I would review the five conflicts first. Eight confirmed conversions put the minimum at 30.77% of all 26 visitors. If the other eleven all converted, the rate would be 73.08%. These are possible extremes, not forecasts. [Try the scenario](https://ruslan-sadyrbekov.github.io/#crm).
+For the newsletter I would review the five conflicts first. Eight confirmed conversions put the minimum at 30.77% of all 26 visitors. If the other eleven all converted, the rate would be 73.08%. These are possible extremes, not forecasts.
 
 ## Run with Python 3.13
 
@@ -34,6 +36,10 @@ python -m unittest -v
 The script writes `channel_metrics.csv`, `metrics.json` and `conversion.png` to `outputs/`.
 
 The second script runs a [SQLite query](bi/visitors.sql) and writes a separate table to `outputs/Visits.csv`. I group CRM rows by visitor before joining them to visits. A missing CRM row stays in the result. Without an event timestamp I cannot choose the latest of two conflicting statuses. The tests compare the SQL result to the pandas analysis and check the distinct total.
+
+## Which records need review?
+
+The [review query](bi/review.sql) counts each visitor’s channels using a window function, then lists unresolved cases with conflicts first. Import the exported CSV into a SQLite table named Visits to run it. There are 22 people with an unclear status. Separately, 22 people visited more than one channel. Those groups only partially overlap.
 
 ## Power BI
 
