@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="552" viewBox="0 0 1030 552" role="img" aria-labelledby="title detail">
+<title id="title">Which channel has the clearest conversion data?</title>
+<desc id="detail">Fictional data. Across 61 unique visitors, 39 have an unambiguous status and 17 converted. Eight have conflicting records and 14 have no known status.</desc>
+<rect width="1030" height="552" rx="18" fill="#112531"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="36" y="38" text-anchor="start" font-size="14" fill="#74e0c3" font-weight="700">CRM    /    SYNTHETIC DATA</text>
+<text x="992" y="38" text-anchor="end" font-size="16" fill="#b7cfd5" font-weight="500">100 sessions   ·   61 visitors   ·   17 conversions</text>
+<text x="36" y="82" text-anchor="start" font-size="32" fill="#ffffff" font-weight="700">How much of each channel can I measure?</text>
+<text x="36" y="116" text-anchor="start" font-size="18" fill="#b7cfd5" font-weight="400">Newsletter has the highest rate among known visitors. Eleven of its 26 visitors have no clear outcome.</text>
+<rect x="36" y="143" width="956.00" height="1" rx="0" fill="#39505a"/>
+<text x="36" y="174" text-anchor="start" font-size="16" fill="#b7cfd5" font-weight="600">Channel</text>
+<text x="204" y="174" text-anchor="start" font-size="16" fill="#b7cfd5" font-weight="600">Known / total</text>
+<text x="370" y="174" text-anchor="start" font-size="16" fill="#b7cfd5" font-weight="600">Coverage</text>
+<text x="631" y="174" text-anchor="start" font-size="16" fill="#b7cfd5" font-weight="600">Converted / known</text>
+<text x="823" y="174" text-anchor="start" font-size="16" fill="#b7cfd5" font-weight="600">Converted / all</text>
+<text x="36" y="211" text-anchor="start" font-size="19" fill="#fff" font-weight="600">Newsletter</text>
+<text x="204" y="211" text-anchor="start" font-size="18" fill="#e6f4f7" font-weight="400">15 / 26</text>
+<rect x="370" y="199" width="158.00" height="10" rx="4" fill="#48606c"/>
+<rect x="370" y="199" width="91.15" height="10" rx="4" fill="#74e0c3"/>
+<text x="544" y="211" text-anchor="start" font-size="17" fill="#74e0c3" font-weight="600">57.7%</text>
+<text x="631" y="211" text-anchor="start" font-size="17" fill="#e6f4f7" font-weight="400">8 / 15</text>
+<text x="710" y="211" text-anchor="start" font-size="18" fill="#ffc376" font-weight="600">53.3%</text>
+<text x="823" y="211" text-anchor="start" font-size="17" fill="#e6f4f7" font-weight="400">8 / 26</text>
+<text x="900" y="211" text-anchor="start" font-size="18" fill="#fff" font-weight="600">30.8%</text>
+<text x="36" y="264" text-anchor="start" font-size="19" fill="#fff" font-weight="600">Google</text>
+<text x="204" y="264" text-anchor="start" font-size="18" fill="#e6f4f7" font-weight="400">15 / 25</text>
+<rect x="370" y="252" width="158.00" height="10" rx="4" fill="#48606c"/>
+<rect x="370" y="252" width="94.80" height="10" rx="4" fill="#74e0c3"/>
+<text x="544" y="264" text-anchor="start" font-size="17" fill="#74e0c3" font-weight="600">60.0%</text>
+<text x="631" y="264" text-anchor="start" font-size="17" fill="#e6f4f7" font-weight="400">7 / 15</text>
+<text x="710" y="264" text-anchor="start" font-size="18" fill="#ffc376" font-weight="600">46.7%</text>
+<text x="823" y="264" text-anchor="start" font-size="17" fill="#e6f4f7" font-weight="400">7 / 25</text>
+<text x="900" y="264" text-anchor="start" font-size="18" fill="#fff" font-weight="600">28.0%</text>
+<text x="36" y="317" text-anchor="start" font-size="19" fill="#fff" font-weight="600">LinkedIn</text>
+<text x="204" y="317" text-anchor="start" font-size="18" fill="#e6f4f7" font-weight="400">9 / 17</text>
+<rect x="370" y="305" width="158.00" height="10" rx="4" fill="#48606c"/>
+<rect x="370" y="305" width="83.65" height="10" rx="4" fill="#74e0c3"/>
+<text x="544" y="317" text-anchor="start" font-size="17" fill="#74e0c3" font-weight="600">52.9%</text>
+<text x="631" y="317" text-anchor="start" font-size="17" fill="#e6f4f7" font-weight="400">3 / 9</text>
+<text x="710" y="317" text-anchor="start" font-size="18" fill="#ffc376" font-weight="600">33.3%</text>
+<text x="823" y="317" text-anchor="start" font-size="17" fill="#e6f4f7" font-weight="400">3 / 17</text>
+<text x="900" y="317" text-anchor="start" font-size="18" fill="#fff" font-weight="600">17.6%</text>
+<text x="36" y="370" text-anchor="start" font-size="19" fill="#fff" font-weight="600">Facebook</text>
+<text x="204" y="370" text-anchor="start" font-size="18" fill="#e6f4f7" font-weight="400">12 / 17</text>
+<rect x="370" y="358" width="158.00" height="10" rx="4" fill="#48606c"/>
+<rect x="370" y="358" width="111.53" height="10" rx="4" fill="#74e0c3"/>
+<text x="544" y="370" text-anchor="start" font-size="17" fill="#74e0c3" font-weight="600">70.6%</text>
+<text x="631" y="370" text-anchor="start" font-size="17" fill="#e6f4f7" font-weight="400">3 / 12</text>
+<text x="710" y="370" text-anchor="start" font-size="18" fill="#ffc376" font-weight="600">25.0%</text>
+<text x="823" y="370" text-anchor="start" font-size="17" fill="#e6f4f7" font-weight="400">3 / 17</text>
+<text x="900" y="370" text-anchor="start" font-size="18" fill="#fff" font-weight="600">17.6%</text>
+<rect x="22" y="390" width="983.00" height="49" rx="8" fill="#1c3845"/>
+<text x="36" y="423" text-anchor="start" font-size="19" fill="#fff" font-weight="600">All channels</text>
+<text x="204" y="423" text-anchor="start" font-size="18" fill="#e6f4f7" font-weight="400">39 / 61</text>
+<rect x="370" y="411" width="158.00" height="10" rx="4" fill="#48606c"/>
+<rect x="370" y="411" width="101.02" height="10" rx="4" fill="#74e0c3"/>
+<text x="544" y="423" text-anchor="start" font-size="17" fill="#74e0c3" font-weight="600">63.9%</text>
+<text x="631" y="423" text-anchor="start" font-size="17" fill="#e6f4f7" font-weight="400">17 / 39</text>
+<text x="710" y="423" text-anchor="start" font-size="18" fill="#ffc376" font-weight="600">43.6%</text>
+<text x="823" y="423" text-anchor="start" font-size="17" fill="#e6f4f7" font-weight="400">17 / 61</text>
+<text x="900" y="423" text-anchor="start" font-size="18" fill="#fff" font-weight="600">27.9%</text>
+<text x="36" y="485" text-anchor="start" font-size="19" fill="#74e0c3" font-weight="650">Why 61 rather than 85?</text>
+<text x="36" y="517" text-anchor="start" font-size="17" fill="#b7cfd5" font-weight="400">22 people visited through multiple channels. I count them once in the total. No sale is attributed to a channel.</text>
+</g>
+</svg>

@@ -1,0 +1,28 @@
+// Create each measure separately in the Visits table. Format the last three as percentages.
+
+Visitors =
+    DISTINCTCOUNT(Visits[user_id])
+
+Sessions =
+    SUM(Visits[sessions])
+
+Known visitors =
+    COALESCE(CALCULATE([Visitors], KEEPFILTERS(Visits[status] IN {"Converted", "Lost", "Prospect"})), 0)
+
+Conversions =
+    COALESCE(CALCULATE([Visitors], KEEPFILTERS(Visits[status] = "Converted")), 0)
+
+Conflicts =
+    COALESCE(CALCULATE([Visitors], KEEPFILTERS(Visits[status] = "Conflict")), 0)
+
+Unknown =
+    [Visitors] - [Known visitors] - [Conflicts]
+
+Coverage =
+    DIVIDE([Known visitors], [Visitors])
+
+Conversion rate =
+    DIVIDE([Conversions], [Known visitors])
+
+Confirmed share =
+    DIVIDE([Conversions], [Visitors])

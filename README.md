@@ -12,6 +12,14 @@ I count Converted, Prospect and Lost as known statuses. If nobody with a known s
 
 A visitor can appear under several sources, so these rates cannot tell me which visit caused a conversion.
 
+## Why the totals change
+
+![Coverage and two conversion measures by source, with a deduplicated total](bi/overview.svg)
+
+The four channel counts add up to 85. I found 22 people in more than one channel, so the overall total is 61 distinct visitors. Of those, 39 have a clear status, eight have conflicting records and 14 have no known status. Counting each source as a separate audience would also overstate the number of conversions.
+
+For the newsletter I would review the five conflicts first. Eight confirmed conversions put the minimum at 30.77% of all 26 visitors. If the other eleven all converted, the rate would be 73.08%. These are possible extremes, not forecasts. [Try the scenario](https://ruslan-sadyrbekov.github.io/#crm).
+
 ## Run with Python 3.13
 
 Use a virtual environment.
@@ -19,7 +27,19 @@ Use a virtual environment.
 ~~~sh
 python -m pip install -r requirements.txt
 python run.py
+python export_bi.py
 python -m unittest -v
 ~~~
 
 The script writes `channel_metrics.csv`, `metrics.json` and `conversion.png` to `outputs/`.
+
+The second script runs a [SQLite query](bi/visitors.sql) and writes a separate table to `outputs/Visits.csv`. I group CRM rows by visitor before joining them to visits. A missing CRM row stays in the result. Without an event timestamp I cannot choose the latest of two conflicting statuses. The tests compare the SQL result to the pandas analysis and check the distinct total.
+
+## Power BI
+
+1. Import `Visits.csv` as **Visits**. Set **user_id**, **source** and **status** to text and **sessions** to whole number.
+2. Add the nine [DAX measures](bi/measures.dax) individually. Format Coverage, Conversion rate and Confirmed share as percentages.
+3. Put source in a slicer. Use Visitors, Known visitors and Conversions on cards. In a table by source, compare Coverage, Conversion rate and Confirmed share with Unknown and Conflicts.
+4. Choose newsletter to check 8 / 15, 15 / 26 and 8 / 26. Clear the filter to check 17 / 39, 39 / 61 and 17 / 61. The total must be recalculated from unique people. Summing channel counts or averaging rates gives a different result.
+
+The chart above is a static reference calculated from the fictional data. It can be checked without Power BI.
